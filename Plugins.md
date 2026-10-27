@@ -1,0 +1,35 @@
+# Extra features (plugins)
+
+The core of Personal OS is small on purpose. Everything extra is a **plugin** that you can switch on or off in **Settings > Plugins**.
+
+Before you turn a plugin on, the app shows the list of things it asks to do (for example "show a block in the questionnaire"). You confirm it. Turning a plugin off never deletes its data.
+
+None of the plugins below ever changes your scores or gives you points.
+
+## Calendar (on by default)
+
+A calendar to remember things, not to judge them. Pick a day, add an event with a title, an optional time, a category and notes, and choose whether it repeats (daily, weekly, monthly or yearly). Changes apply to every repeat of an event.
+
+## Mood tracker
+
+A small 1 to 5 scale in the evening questionnaire. A page shows how your mood moved over 14 or 30 days. Days without a mood are shown as gaps, not as low moods.
+
+## Journal
+
+A private place for longer writing, apart from the questionnaire. You can see your entries as a list or as a board, attach a mood to an entry, and search. A card called **On this day** shows what you wrote on the same date in earlier years. It never sends a notification.
+
+## Daily quote
+
+One short quote a day, under the date on Home.
+
+## Health (daily steps)
+
+Shows the number of steps your phone sends every day, as a mirror next to your habits. It never ticks a habit for you. See [Send your daily steps from an iPhone](Steps-from-your-iPhone).
+
+## Choosing your dock
+
+In **Settings > Dock** you choose which pages sit in the bar at the bottom, and in which order. The rest stay in **More**.
+
+## Writing your own
+
+If you are a developer, see [For developers](For-developers).
