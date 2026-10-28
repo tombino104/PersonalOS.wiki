@@ -4,6 +4,8 @@ The **Health** plugin shows one number a day: your steps. It is a mirror next to
 
 Apple Health keeps its data only on the iPhone, so the phone has to send the number. You can do it for free with the **Shortcuts** app that is already on your iPhone. No other app is needed.
 
+> **Known problem on umbrelOS:** the umbrelOS login stands in front of the app and a shortcut cannot sign in, so the phone is stopped before it reaches Personal OS. Until this is solved, sending steps works only if the app is reached without the umbrelOS login (for example with Docker on your own machine).
+>
 > These steps have not been tested on every iPhone and iOS version. Button names may differ a little. If something does not match, open an issue and say what you see.
 
 ## 1. In Personal OS
