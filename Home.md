@@ -17,7 +17,7 @@ You can [try the live demo](https://tombino104.github.io/PersonalOS/) right now.
 
 - [Areas, habits and weights](Areas-and-habits)
 - [How the score works](How-the-score-works)
-- [Home, the Star and past reports](Home-Star-and-reports)
+- [Home, the Star, past reports and recaps](Home-Star-and-reports)
 - [Extra features (plugins)](Plugins)
 - [Use it on your phone](On-your-phone)
 - [Send your daily steps from an iPhone](Steps-from-your-iPhone)

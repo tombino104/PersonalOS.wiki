@@ -20,3 +20,17 @@ In **More > Past reports** every evening is kept exactly as it was: the habits, 
 ## The weekly review
 
 One week at a time, with a gentle comparison against the week before. See [Using it every day](Every-evening).
+
+## Monthly and yearly recap
+
+Open **More > Recap** to look back at a whole month or a whole year. Use the Month and Year buttons and the arrows to move between periods.
+
+It shows:
+
+- **The days you showed up.** A small calendar for a month, or month-by-month bars for a year.
+- **The six areas**, compared with the period before.
+- **The habits you kept most often.**
+- **Your fullest week.**
+- **The lines you wrote** in your questionnaires.
+
+It only describes your days. There are no grades, and a blank day is empty, not zero. In the first week of a new month, Home shows a card that opens the recap of the month that just ended. It never sends a notification.
