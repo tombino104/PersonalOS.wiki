@@ -1,4 +1,4 @@
-# Home, the Star and past reports
+# Home, the Star and looking back
 
 ## Home
 
@@ -13,24 +13,19 @@ The Star draws the **six areas together** as one shape, for the last 7 or 30 day
 
 Tap an area to see its habits and how many days you kept each one. The Star is a way to notice which area is quiet. It does not say you must fix it.
 
-## Past reports
+## Looking back: the review
 
-In **More > Past reports** every evening is kept exactly as it was: the habits, the weights, the ticks and your free line. Nothing is ever deleted. If a habit has been archived since, it is still there in the old reports.
+Open **More > Review** to look back at any **week, month or year**. The Week, Month and Year buttons switch the view, and the arrows (or "This week") move you through time.
 
-## The weekly review
+In a week or a month, **tap a day** to read that evening's report right under it: the habits, the ticks and your free line. If you use the journal, what you wrote that day is there too. Nothing is ever deleted, and an archived habit stays in the old reports. In a year, tap a month to open it.
 
-One week at a time, with a gentle comparison against the week before. See [Using it every day](Every-evening).
+The review shows:
 
-## Monthly and yearly recap
-
-Open **More > Recap** to look back at a whole month or a whole year. Use the Month and Year buttons and the arrows to move between periods.
-
-It shows:
-
-- **The days you showed up.** A small calendar for a month, or month-by-month bars for a year.
+- **The days you showed up.** A strip of seven days for a week, a small calendar for a month, month-by-month bars for a year.
 - **The six areas**, compared with the period before.
 - **The habits you kept most often.**
-- **Your fullest week.**
+- **Your fullest week** (month and year).
 - **The lines you wrote** in your questionnaires.
+- **A free note** for the week, only for you.
 
-It only describes your days. There are no grades, and a blank day is empty, not zero. In the first week of a new month, Home shows a card that opens the recap of the month that just ended. It never sends a notification.
+It only describes your days. There are no grades, and a blank day is empty, not zero. In the first week of a new month, Home shows a card that opens the month that just ended. It never sends a notification.

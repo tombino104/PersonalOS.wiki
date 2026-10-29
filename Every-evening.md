@@ -21,8 +21,8 @@ If you turned on plugins, their blocks appear here too, for example a mood scale
 
 ## Once a week
 
-Open the **weekly review** (in More). It shows one week at a time: the days you recorded, the six areas compared with the week before, how many days you kept each habit, the lines you wrote, and a free note for the week. It only describes the week and never grades it.
+Open **More > Review** (the Week view). It shows one week at a time: the days you recorded, the six areas compared with the week before, how many days you kept each habit, the lines you wrote, and a free note for the week. It only describes the week and never grades it.
 
 ## Looking back
 
-See [Home, the Star and past reports](Home-Star-and-reports).
+See [Home, the Star and looking back](Home-Star-and-reports).

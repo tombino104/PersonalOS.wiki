@@ -11,7 +11,7 @@
 - [Every evening](Every-evening)
 - [Areas and habits](Areas-and-habits)
 - [How the score works](How-the-score-works)
-- [Home, Star, reports](Home-Star-and-reports)
+- [Home, Star, looking back](Home-Star-and-reports)
 - [Plugins](Plugins)
 
 **Phone and data**
