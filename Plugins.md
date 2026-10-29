@@ -28,7 +28,7 @@ Shows the number of steps your phone sends every day, as a mirror next to your h
 
 ## Choosing your dock
 
-In **Settings > Dock** you choose which pages sit in the bar at the bottom, and in which order. The rest stay in **More**.
+In **Settings > Appearance > Dock** you choose which pages sit in the bar at the bottom, and in which order. The rest stay in **More**.
 
 ## Writing your own
 

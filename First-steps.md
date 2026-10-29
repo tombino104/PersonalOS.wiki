@@ -23,13 +23,13 @@ Read more in [Areas, habits and weights](Areas-and-habits).
 
 In **Settings > Plugins** you switch extra features on or off: a mood tracker, a journal, a daily quote and more. See [Plugins](Plugins). A calendar is already on.
 
-In **Settings > Dock** you choose which pages sit in the bar at the bottom of the app.
+In **Settings > Appearance > Dock** you choose which pages sit in the bar at the bottom of the app.
 
 ## 4. Make it yours
 
 - **Theme:** light or dark.
 - **Language:** English or Italian.
-- **Settings > Mascot:** a photo, the name the app uses for you and a short note. Only you see it.
+- **Settings > Account > Mascot:** a photo, the name the app uses for you and a short note. Only you see it.
 
 ## 5. Put it on your phone
 
@@ -39,4 +39,4 @@ See [Use it on your phone](On-your-phone). It is worth doing now, because the ev
 
 See [Using it every day](Every-evening).
 
-There is also a short built-in guide in the app: **Settings > Guide**.
+There is also a short built-in guide in the app: **Settings > Help > Guide**.

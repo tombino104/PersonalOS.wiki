@@ -13,7 +13,7 @@ Nothing is sent to anyone, and there is no tracking.
 
 The app makes a backup **every night** (03:00 by default, you can change the time or turn it off). If the device was off, it is made as soon as it is on again. The last 7 are kept, in the `backups` folder inside `data`.
 
-## In Settings > Backups
+## In Settings > Account > Backups
 
 - **Back up now** and download the file.
 - **Restore** from a saved backup, or from a file you upload. Before a restore, the app backs up the current state first, so you can undo it.
