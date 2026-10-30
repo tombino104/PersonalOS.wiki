@@ -17,6 +17,8 @@ For each habit you choose:
 - **The days it applies to**, for example only Monday and Thursday. On other days it does not show up.
 - Optional: a short description of what counts, or a goal like "3 times a week" instead of fixed days.
 
+Not sure what to add? When you create a habit, tap **Need ideas?** under the name: you get a few suggestions for that area. Tapping one fills the name, the weight and the weekly goal, and you can change everything before saving.
+
 Read more in [Areas, habits and weights](Areas-and-habits).
 
 ## 3. Choose your extras
