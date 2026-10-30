@@ -17,7 +17,7 @@ Tap an area to see its habits and how many days you kept each one. The Star is a
 
 Open **More > Review** to look back at any **week, month or year**. The Week, Month and Year buttons switch the view, and the arrows (or "This week") move you through time.
 
-In a week or a month, **tap a day** to read that evening's report right under it: the habits, the ticks and your free line. If you use the journal, what you wrote that day is there too. Nothing is ever deleted, and an archived habit stays in the old reports. In a year, tap a month to open it.
+In a week or a month, **tap a day** to read that evening's report. It opens in a folded card under the six areas (and the app remembers if you left it open): the habits, the ticks and your free line. If you use the journal, what you wrote that day is there too. Nothing is ever deleted, and an archived habit stays in the old reports. In a year, tap a month to open it.
 
 The review shows:
 

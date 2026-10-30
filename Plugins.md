@@ -22,6 +22,10 @@ A private place for longer writing, apart from the questionnaire. You can see yo
 
 One short quote a day, under the date on Home.
 
+## People
+
+A private list of the people you care about, with their name and birthday. Open it from **More > People** (turn it on in **Settings > Plugins** first). The list starts with the next birthdays, and shows how old they turn if you give the year. It never creates points and never sends a notification.
+
 ## Health (daily steps)
 
 Shows the number of steps your phone sends every day, as a mirror next to your habits. It never ticks a habit for you. See [Send your daily steps from an iPhone](Steps-from-your-iPhone).
