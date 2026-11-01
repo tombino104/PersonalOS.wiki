@@ -26,6 +26,20 @@ One short quote a day, under the date on Home.
 
 A private list of the people you care about, with their name and birthday. Open it from **More > People** (turn it on in **Settings > Plugins** first). The list starts with the next birthdays, and shows how old they turn if you give the year. It never creates points and never sends a notification.
 
+## Sleep
+
+Write down when you turned the lights off and when you got up. Open it from **More > Sleep** (turn it on in **Settings > Plugins** first).
+
+You can type the two times by hand whenever you like, so it does not matter if the app is off when you wake up. Or tap **Lights off now** and **I'm up now** when it happens. A night belongs to the day you woke up.
+
+The page shows:
+
+- A **battery**, always marked as an estimate. It comes from a simplified model of how tiredness builds up while you are awake and drains while you sleep. It is not a measurement of your body.
+- Last night against a target you choose (7 hours to start), the average of your last 7 nights, and the range of your bedtimes.
+- The night before also appears in the report of each day.
+
+It never creates points, never sends a notification and never ticks a habit for you. A day without a night is simply empty.
+
 ## Health (daily steps)
 
 Shows the number of steps your phone sends every day, as a mirror next to your habits. It never ticks a habit for you. See [Send your daily steps from an iPhone](Steps-from-your-iPhone).
