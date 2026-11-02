@@ -9,7 +9,7 @@
 3. Add this address:
 
    ```
-   https://github.com/tombino104/personalos-umbrel-store
+   https://github.com/tombino104/tombino104-store
    ```
 
 4. The store now appears in the list. Open it and install **Personal OS**.
