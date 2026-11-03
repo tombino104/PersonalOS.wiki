@@ -38,6 +38,8 @@ The page shows:
 - Last night against a target you choose (7 hours to start), the average of your last 7 nights, and the range of your bedtimes.
 - The night before also appears in the report of each day.
 
+If you forget to log a night, the battery stops showing a number once your last logged wake-up is more than a day old, and asks you to log last night.
+
 If you only log the time you turned the lights off, the battery shows that you are asleep and goes up until you log the wake-up. When you log a night by hand, check the line under the times: it says from which evening to which morning the night goes. If you open the window in the evening it proposes tomorrow, because a night belongs to the day you wake up.
 
 It never creates points, never sends a notification and never ticks a habit for you. A day without a night is simply empty.

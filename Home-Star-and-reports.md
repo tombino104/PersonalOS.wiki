@@ -28,4 +28,4 @@ The review shows:
 - **The lines you wrote** in your questionnaires.
 - **A free note** for the week, only for you.
 
-It only describes your days. There are no grades, and a blank day is empty, not zero. In the first week of a new month, Home shows a card that opens the month that just ended. It never sends a notification.
+It only describes your days. There are no grades, and a blank day is empty, not zero. In the first week of a new month, Home shows a card that opens the month that just ended. You can hide it with the cross, and it goes away once you have opened that recap. It never sends a notification.
