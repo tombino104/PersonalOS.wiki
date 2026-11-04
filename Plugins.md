@@ -37,6 +37,7 @@ The page shows:
 - A **battery**, always marked as an estimate. It comes from a simplified model of how tiredness builds up while you are awake and drains while you sleep. It is not a measurement of your body.
 - Last night against a target you choose (7 hours to start), the average of your last 7 nights, and the range of your bedtimes.
 - The night before also appears in the report of each day.
+- On Home, the battery sits at the top next to the daily quote (below it on a phone), with two buttons, **Lights off now** and **I'm up now**, so you can log the evening and the morning without opening the page.
 
 If you forget to log a night, the battery stops showing a number once your last logged wake-up is more than a day old, and asks you to log last night.
 
